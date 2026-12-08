@@ -11,6 +11,7 @@ Pre-release versions show only when pre-release packages are turned on in VCC or
 | Package | Name |
 | --- | --- |
 | SoulFlame VRM Exporter | `com.soulflame.vrm-exporter` |
+| SoulFlame NTC Optimizer | `com.cucumberworks.ntc` |
 | UniGLTF | `com.vrmc.gltf` |
 | VRM-1.0 | `com.vrmc.vrm` |
 
