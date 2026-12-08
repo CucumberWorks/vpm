@@ -1128,31 +1128,6 @@
           },
           "url": "https://github.com/CucumberWorks/vpm/releases/download/ntc-0.2.0/com.cucumberworks.ntc-0.2.0.zip",
           "zipSHA256": "55e0ba4ab094b408f79112d1f6455df3973bad58a50a4952920b042a80886dce"
-        },
-        "0.3.0": {
-          "name": "com.cucumberworks.ntc",
-          "version": "0.3.0",
-          "displayName": "SoulFlame NTC Optimizer",
-          "description": "Non-destructive GPU Block-Compressed Neural Texture Compression (BC-NTC), avatar texture resolution limiter, and optional QEM mesh optimization for VRChat avatars (NDMF) and SoulFlame VRM Exporter. Open it from VRM > SoulFlame NTC Optimizer or Tools > CucumberWorks > SoulFlame NTC Optimizer.",
-          "unity": "2022.3",
-          "unityRelease": "22f1",
-          "author": {
-            "name": "CucumberWorks",
-            "email": "86063401+CucumberWorks@users.noreply.github.com",
-            "url": "https://github.com/CucumberWorks"
-          },
-          "license": "MPL-2.0",
-          "documentationUrl": "https://cucumberworks.github.io/vpm/",
-          "changelogUrl": "https://github.com/CucumberWorks/vpm/releases",
-          "dependencies": {
-            "com.unity.modules.animation": "1.0.0",
-            "com.unity.modules.imageconversion": "1.0.0",
-            "com.unity.modules.imgui": "1.0.0",
-            "com.unity.modules.jsonserialize": "1.0.0",
-            "com.unity.modules.uielements": "1.0.0"
-          },
-          "url": "https://github.com/CucumberWorks/vpm/releases/download/ntc-0.3.0/com.cucumberworks.ntc-0.3.0.zip",
-          "zipSHA256": "16f9fac39d77d0d50bf7645e8b81007590cdc39c739fd4bd2cf0f9c867e85038"
         }
       }
     }
